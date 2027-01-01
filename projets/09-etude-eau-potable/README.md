@@ -15,14 +15,14 @@ Produire un tableau de bord (Tableau ou Power BI) destiné à un bailleur de fon
 
 🔧 Outils utilisés  
 - Tableau (Story) **ou** Power BI : création des 3 pages / vues et interactivité (filtres).   
-- Power Query / préparation de données (selon l’outil) : nettoyage, jointures, champs calculés. :contentReference[oaicite:3]{index=3}  
-- PowerPoint (ou équivalent) : présentation du contexte, des choix d’indicateurs et démonstration du dashboard. :contentReference[oaicite:4]{index=4}
+- Power Query / préparation de données (selon l’outil) : nettoyage, jointures, champs calculés.  
+- PowerPoint (ou équivalent) : présentation du contexte, des choix d’indicateurs et démonstration du dashboard.
 
 🎓 Compétences acquises  
 - Sélectionner des indicateurs pertinents pour répondre à un besoin d’ONG / bailleur.   
-- Préparer des données multi-sources (jointures + champs calculés) pour la dataviz. :contentReference[oaicite:6]{index=6}  
-- Concevoir un dashboard multi-niveaux (monde / continent / pays) avec filtres. :contentReference[oaicite:7]{index=7}  
-- Construire des visualisations imposées (line, scatter, grouped bar, stacked bar) et une lecture accessible à un public non-technique. :contentReference[oaicite:8]{index=8}  
+- Préparer des données multi-sources (jointures + champs calculés) pour la dataviz.  
+- Concevoir un dashboard multi-niveaux (monde / continent / pays) avec filtres.  
+- Construire des visualisations imposées (line, scatter, grouped bar, stacked bar) et une lecture accessible à un public non-technique.  
 - Présenter et justifier les choix (indicateurs, outil, lisibilité / accessibilité). 
 
 <img src="./img1.png" width="800px" />

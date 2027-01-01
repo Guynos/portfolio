@@ -30,7 +30,7 @@
 
 
 
-* [08 — Analyse des ventes d'une librairie](./projets/08-analyse-ventes-librairie/)
+* [08 — Analyse des ventes d'une librairie](./projets/08%20-%20Analyse%20des%20ventes%20d%27une%20librairie/)
 
 
 
