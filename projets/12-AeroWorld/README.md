@@ -18,7 +18,7 @@ Aéroworld recrute un profil data et veut juger sa façon de mener un projet, du
 
 - Analyse des besoins métier et cahier des charges fonctionnel.
 - Planification avec un diagramme de Gantt.
-- Maquettes puis réalisation de deux tableaux de bord Power BI : suivi de veille et profil.
+- Maquettes puis réalisation de deux tableaux de bord Power BI, dont un suivi de veille.
 - Procédure écrite et vidéo de formation pour les utilisateurs.
 
 ## Résultat
@@ -42,7 +42,6 @@ Power BI, Excel, Word, Miro, Loom, GitHub.
 - [Cahier des charges fonctionnel (PDF)](Cahier_des_charges_fonctionnel.pdf)
 - [Diagramme de Gantt (image)](gantt_portfolio.png)
 - [Maquette du tableau de bord de veille (image)](img2.png)
-- [Maquette du tableau de bord de profil (image)](img1.png)
 - [Procédure de création d'un graphique (PDF)](Proc%C3%A9dure_de_cr%C3%A9ation_d%27un_graphique_d%27analyse_data.pdf)
 - [Vidéo de formation (Loom)](https://www.loom.com/share/4618f8e0423d458188da8e71b25b186d)
 - [Tableau de bord de veille (Power BI)](Power_BI/dashboard%20veille.pbix)
