@@ -1,30 +1,63 @@
-Projet 9 : DWFA – Drinking Water For All (Accès à l’eau potable)
+# Projet 9 : Orienter un financement pour l'accès à l'eau potable
 
-📋 Scénario  
-Vous êtes consultant Data Analyst en mission pour l’ONG DWFA (Drinking Water For All), dont l’objectif est de donner accès à l’eau potable à tous.  
-DWFA dispose de 3 domaines d’expertise (création de services, modernisation, consulting) et a demandé un financement à un bailleur.  
-Si le financement est accordé, il faudra choisir **dans quel pays** intervenir et **via quel domaine** : le tableau de bord doit guider cette décision. 
+> **Projet de formation** (parcours Data Analyst, OpenClassrooms). L'ONG DWFA et la mission sont fictives. Les données viennent de la FAO, de l'OMS, de l'UNICEF et de la Banque mondiale.
 
-🎯 Objectifs  
-Produire un tableau de bord (Tableau ou Power BI) destiné à un bailleur de fonds pour :
-- identifier les pays en difficulté d’accès à l’eau potable ;
-- identifier les pays sur lesquels concentrer les efforts de l’ONG ;
-- comparer les pays via un socle d’indicateurs + des indicateurs spécifiques aux 3 domaines d’expertise ;
-- proposer 3 vues (monde / continent / pays) avec filtres et interactivité ;
-- présenter les résultats dans un support clair. 
+<table>
+<tr>
+<td width="33%" align="center"><h3>3</h3>vues : monde, région, pays</td>
+<td width="33%" align="center"><h3>6,65 Md</h3>de personnes avec un service de base</td>
+<td width="33%" align="center"><h3>870 370</h3>décès liés à l'eau en 2016</td>
+</tr>
+</table>
 
-🔧 Outils utilisés  
-- Tableau (Story) **ou** Power BI : création des 3 pages / vues et interactivité (filtres).   
-- Power Query / préparation de données (selon l’outil) : nettoyage, jointures, champs calculés.  
-- PowerPoint (ou équivalent) : présentation du contexte, des choix d’indicateurs et démonstration du dashboard.
+## Le problème de gestion
 
-🎓 Compétences acquises  
-- Sélectionner des indicateurs pertinents pour répondre à un besoin d’ONG / bailleur.   
-- Préparer des données multi-sources (jointures + champs calculés) pour la dataviz.  
-- Concevoir un dashboard multi-niveaux (monde / continent / pays) avec filtres.  
-- Construire des visualisations imposées (line, scatter, grouped bar, stacked bar) et une lecture accessible à un public non-technique.  
-- Présenter et justifier les choix (indicateurs, outil, lisibilité / accessibilité). 
+Une ONG demande un financement à un bailleur de fonds. Il faut pouvoir choisir dans quel pays intervenir, et avec quel type d'action : créer des services, les moderniser ou conseiller les autorités.
 
-<img src="./img1.png" width="800px" />
-<img src="./img2.png" width="800px" />
-<img src="./img3.png" width="800px" />
+## Ce que j'ai fait
+
+- Choix des indicateurs et maquettes des trois vues.
+- Nettoyage et rapprochement des sources avec Power Query, puis modèle de données relationnel.
+- Un graphique d'aide à la décision pour chacun des trois types d'action.
+- Un filtre pour écarter les pays trop instables politiquement.
+
+## Résultat
+
+- Un tableau de bord Power BI interactif en trois vues : monde, région, pays.
+- En 2016, 6,65 milliards de personnes sur 7,45 milliards ont accès à un service d'eau de base.
+- La même année, 870 370 décès sont liés à une eau insalubre ou à un manque d'hygiène et d'assainissement.
+
+**Limites.** Le tableau de bord aide à comparer les pays. Il ne désigne pas de pays cible à lui seul.
+
+## Aperçu
+
+<img src="./img1.png" alt="Vue monde" width="800" />
+
+*Vue monde*
+
+<details>
+<summary>Voir les autres visuels</summary>
+
+<img src="./img2.png" alt="Vue région" width="800" />
+
+*Vue région*
+
+<img src="./img3.png" alt="Vue pays" width="800" />
+
+*Vue pays*
+
+</details>
+
+## Outils
+
+Power BI, Power Query, PowerPoint.
+
+## Livrables
+
+- [Tableau de bord (Power BI)](Bardey_R%C3%A9mi_2_dashboard_102025.pbix)
+- [Présentation (PDF)](Bardey_R%C3%A9mi_1_presentation_102025.pdf)
+- [Compte rendu de lancement fourni (PDF)](CR%2Br%C3%A9union%2Blancement%2BDWFA.pdf)
+
+---
+
+[← Projet 8](../08%20-%20Analyse%20des%20ventes%20d%27une%20librairie/README.md) · [Accueil](../../README.md) · [Projet 10 →](../10-etude-marche-python/README.md)

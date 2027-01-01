@@ -1,30 +1,63 @@
-Projet 11 : ONCFM — Détection automatique de faux billets (Machine Learning)
+# Projet 11 : Détecter les faux billets avec le machine learning
 
-📋 Scénario  
-Votre entreprise a décroché un contrat avec l’ONCFM (Organisation nationale de lutte contre le faux-monnayage).  
-L’objectif est de fournir une solution de machine learning qui, à partir des mesures d’un billet scanné, prédit automatiquement s’il est **vrai** ou **faux**. 
+> **Projet de formation** (parcours Data Analyst, OpenClassrooms). L'organisme, l'ONCFM, et la mission sont fictifs.
 
-🎯 Objectifs  
-- Réaliser une analyse descriptive du dataset (répartition des dimensions, proportion vrais/faux).  
-- Construire un algorithme utilisant 6 variables géométriques (length, height_left, height_right, margin_up, margin_low, diagonal).  
-- Tester et comparer 4 modèles recommandés : **Régression logistique**, **K-Means** (centroïdes), **KNN**, **Random Forest**.   
-- Évaluer avec une **matrice de confusion** (faux positifs / faux négatifs) et choisir le modèle final en priorisant la détection des faux billets.  
-- Livrer un **script** de prédiction utilisable : entrée par valeurs unitaires ou par fichier CSV (type `billets_production.csv`), sortie binaire.  
-- Présenter la démarche et les résultats dans un support. 
+<table>
+<tr>
+<td width="33%" align="center"><h3>1 500</h3>billets analysés</td>
+<td width="33%" align="center"><h3>4</h3>modèles comparés</td>
+<td width="33%" align="center"><h3>297 / 300</h3>billets bien classés</td>
+</tr>
+</table>
 
-🔧 Outils utilisés  
-- Python : préparation des données, entraînement et évaluation des modèles.   
-- Notebook : analyse descriptive + comparaison des algorithmes.   
-- Script Python : application “production” de prédiction (valeurs ou CSV → vrai/faux).  
-- PowerPoint (ou équivalent) : restitution des traitements, résultats, choix du modèle et démonstration du script. 
+## Le problème de gestion
 
-🎓 Compétences acquises  
-- Réaliser une analyse descriptive et contrôler la qualité d’un dataset.  
-- Mettre en concurrence plusieurs modèles de classification (supervisés et non supervisé).  
-- Interpréter une matrice de confusion (FP/FN) selon un critère métier.  
-- Industrialiser une prédiction via un script (entrée CSV / valeurs, sortie binaire).  
-- Présenter des résultats de data science à un public métier. 
+L'ONCFM veut repérer les faux billets à partir de leurs dimensions. L'erreur la plus coûteuse est un faux billet accepté comme vrai : le choix du modèle doit en tenir compte.
 
-<img src="./img1.png" width="800px" />
-<img src="./img2.png" width="800px" />
-<img src="./img3.png" width="800px" />
+## Ce que j'ai fait
+
+- Analyse de 1 500 billets (1 000 vrais, 500 faux) décrits par six mesures.
+- Estimation des 37 valeurs manquantes par régression linéaire.
+- Comparaison de quatre modèles : régression logistique, KNN, Random Forest et K-means.
+- Choix du modèle selon le nombre de faux billets acceptés, et pas seulement le taux de réussite.
+- Notebook de prédiction qui lit un fichier CSV et exporte le résultat avec une probabilité.
+
+## Résultat
+
+- Modèle retenu : la régression logistique, avec 297 billets bien classés sur 300 billets de test.
+- 2 faux billets sur 100 sont acceptés à tort et 1 vrai billet sur 200 est rejeté.
+- Le Random Forest fait les mêmes scores. J'ai préféré la régression logistique, plus simple à expliquer et dont le seuil se règle selon le risque accepté.
+
+## Aperçu
+
+<img src="./img1.png" alt="Dimensions des vrais et des faux billets" width="800" />
+
+*Dimensions des vrais et des faux billets*
+
+<details>
+<summary>Voir les autres visuels</summary>
+
+<img src="./img2.png" alt="Mesures avant et après standardisation" width="800" />
+
+*Mesures avant et après standardisation*
+
+<img src="./img3.png" alt="Comparaison des quatre modèles" width="800" />
+
+*Comparaison des quatre modèles*
+
+</details>
+
+## Outils
+
+Python (Pandas, scikit-learn, statsmodels, SciPy, Joblib, Matplotlib, Seaborn), PowerPoint.
+
+## Livrables
+
+- [Notebook d'analyse](Bardey_R%C3%A9mi_1_Notebook_analyse_012026.ipynb)
+- [Notebook de prédiction](Bardey_R%C3%A9mi_2_Notebook_script_012026.ipynb)
+- [Présentation (PDF)](Bardey_R%C3%A9mi_3_pr%C3%A9sentation_012026.pdf)
+- [Cahier des charges fourni (PDF)](Cahier%2Bdes%2Bcharges%2Bd%C3%A9tection%2Bfaux%2Bbillets_P12_DAS.pdf)
+
+---
+
+[← Projet 10](../10-etude-marche-python/README.md) · [Accueil](../../README.md) · [Projet 12 →](../12-AeroWorld/README.md)

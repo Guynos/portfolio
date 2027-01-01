@@ -1,107 +1,61 @@
-# Projet 1 : Faites une analyse de ventes pour un e-commerce
+# Projet 1 : Suivre les ventes d'un site e-commerce
 
+> **Projet de formation** (parcours Data Analyst, OpenClassrooms). L'entreprise, Grand Marché, et la situation sont fictives.
 
+<table>
+<tr>
+<td width="33%" align="center"><h3>480 → 650 k€</h3>chiffre d'affaires mensuel, environ</td>
+<td width="33%" align="center"><h3>10 % → 5 %</h3>taux de conversion, environ</td>
+<td width="33%" align="center"><h3>39 663 €</h3>ventes aux clients affiliés en février</td>
+</tr>
+</table>
 
-## &#128203; Scénario
+## Le problème de gestion
 
-Votre diplôme obtenu, cela fait maintenant 1 an que vous travaillez en tant que Data Analyst au service Marketing du Grand Marché, une entreprise de grande distribution dans plusieurs secteurs (nourriture, biens de consommation et high tech). Elle gère un entrepôt et livre à domicile les commandes effectuées par les clients sur son site Internet. 
+Grand Marché vend en ligne des produits alimentaires, des biens de consommation et du high-tech. La direction marketing a besoin d'un rapport mensuel qui réponde à une question simple : la croissance du site est-elle saine ?
 
+## Ce que j'ai fait
 
+- Sélection des graphiques utiles à la décision parmi les 16 disponibles.
+- Analyse du chiffre d'affaires par catégorie, du trafic, du taux de conversion et du panier.
+- Synthèse des achats des clients affiliés dans Excel, avec des tableaux croisés dynamiques.
+- Rédaction d'un rapport mensuel de 8 pages avec des recommandations.
 
-## &#127919; Objectifs
+## Résultat
 
-* Créer un rapport mensuel des actions marketing ainsi qu'une première analyse des chiffres du mois précédent.
+- Le chiffre d'affaires mensuel passe d'environ 480 k€ en mars 2019 à environ 650 k€ en février 2020, pendant que l'alimentaire remplace le high-tech.
+- Le trafic progresse bien plus vite que les ventes : le taux de conversion tombe d'environ 10 % à 5 % sur la même période.
+- Le chiffre d'affaires des clients affiliés atteint 39 663 € en février, contre 27 400 € en septembre.
+- Recommandations : travailler la conversion des nouveaux visiteurs et augmenter le panier moyen.
 
-* Analyser et selectionner les graphiques pertinents pour présenter : 
+## Aperçu
 
-* La proportion des ventes par catégorie de produit 
+<img src="./12.png" alt="Chiffre d'affaires mensuel par catégorie" width="800" />
 
-* Le montant des achats des clients (montant du panier) 
+*Chiffre d'affaires mensuel par catégorie*
 
-* Les évolutions : du chiffre d'affaires, du nombre d'achats des clients, du ratio (nombre d’achats des clients)/(nombre de visites) au cours du temps, du nombre de visites sur le site web au cours du temps, de la variabilité du temps passé par les visiteurs sur le site web (pour les sessions ayant abouti à un achat).
+<details>
+<summary>Voir les autres visuels</summary>
 
-* Le temps passé par les visiteurs sur le site web (pour les sessions ayant abouti à un achat) 
-* L’évolution du chiffre d’affaires dans les prochains mois.
+<img src="./3.png" alt="Taux de conversion" width="800" />
 
-## &#128295; Outils utilisés
+*Taux de conversion*
 
-* **Excel** : tableaux croisés dynamique, graphique.
+<img src="./2.png" alt="Ventes et visites sur le site" width="800" />
 
-* **Power Point** : Présentation des résultats.
+*Ventes et visites sur le site*
 
+</details>
 
+## Outils
 
-## &#127891; Compétences acquises
+Excel (tableaux croisés dynamiques, graphiques), PowerPoint.
 
-* Analyse de données chiffrés
+## Livrables
 
-* Tableau croisé dynamique Excel
+- [Rapport mensuel (PDF)](Bardey_R%C3%A9mi_1_rapport_mensuel_022025.pdf)
+- [Analyse des clients affiliés (Excel)](Bardey_R%C3%A9mi_2_clients_affilies_022025.xlsx)
 
+---
 
-
-## Graphiques proposés
-
-
-
-<img src="./1.png" width="800px" />
-
-
-
-<img src="./2.png" width="800px" />
-
-
-
-<img src="./3.png" width="800px" />
-
-
-
-<img src="./4.png" width="800px" />
-
-
-
-<img src="./5.png" width="800px" />
-
-
-
-<img src="./6.png" width="800px" />
-
-
-
-<img src="./7.png" width="800px" />
-
-
-
-<img src="./8.png" width="800px" />
-
-
-
-<img src="./9.png" width="800px" />
-
-
-
-<img src="./10.png" width="800px" />
-
-
-
-<img src="./11.png" width="800px" />
-
-
-
-<img src="./12.png" width="800px" />
-
-
-
-<img src="./13.png" width="800px" />
-
-
-
-<img src="./14.png" width="800px" />
-
-
-
-<img src="./15.png" width="800px" />
-
-
-
-<img src="./16.png" width="800px" />
-
+[Accueil](../../README.md) · [Projet 2 →](../02-requeter-base-donnees-sql/README.md)

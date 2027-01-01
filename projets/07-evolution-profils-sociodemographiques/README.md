@@ -1,24 +1,51 @@
-# Projet 7 : Analysez des indicateurs de l'égalité femme-homme avec Knime
+# Projet 7 : Automatiser le calcul de l'index égalité femmes-hommes
 
-## &#128203; Scénario
-Nous sommes employé, en tant que *Data Analyst*, d'un cabinet de consultant spécialisé dans la transformation digitale des entreprises. Ce dernier compte déjà plus de 150 salariés et est en phase de croissance importante. Il souhaite afficher une politique volontariste pour le développement de l'égalité femme-homme au sein du cabinet.
+> **Projet de formation** (parcours Data Analyst, OpenClassrooms). Le cabinet et ses salariés sont fictifs.
 
-## &#127919; Objectifs
-Automatiser la création d'un rapport de diagnostic sur l'égalité professionnelle à partir des données du Système d’Informations des Ressources Humaines (SIRH) en utilisant le logiciel **Knime**. Il faut créer un *workflow* permettant d'importer et de préparer les données, de générer un fichier CSV (respectant la RGPD) utilisable pour de futures analyses et créer les graphiques des indicateurs du diagnostic.
+<table>
+<tr>
+<td width="33%" align="center"><h3>256</h3>salariés</td>
+<td width="33%" align="center"><h3>5</h3>indicateurs calculés</td>
+<td width="33%" align="center"><h3>1,6 %</h3>d'écart de rémunération</td>
+</tr>
+</table>
 
-## &#128295; Outils utilisés
-* **Pandas** : importation et regroupements des sources de données.
-* **Knime**  : création du rapport de diagnostic.
+## Le problème de gestion
 
-## &#127891; Compétences acquises
-* Transférer des données vers une zone de préparation.
-* Collecter des données en respectant le RGPD.
-* Préparer des données pour l'analyse en respectant les normes internes à l’entreprise.
+Un cabinet de conseil de 256 salariés doit publier chaque année son index d'égalité professionnelle. Le calcul part de plusieurs fichiers RH qui contiennent des données personnelles.
 
-## Aperçu des indicteurs créés
-<img src='./images/example-output-01.png' width='480px' />
+## Ce que j'ai fait
 
-<img src='./images/example-output-02.png' width='480px' />
+- Construction d'un workflow KNIME qui importe, contrôle et réunit trois fichiers RH.
+- Pseudonymisation des salariés et suppression des données inutiles, pour respecter le RGPD.
+- Calcul des cinq indicateurs de l'index et création automatique des graphiques.
+- Présentation des écarts et des actions à mener.
 
-## *Workflow* Knime
-<img src='analyse-indicateurs-egalite-femme-homme.svg' />
+## Résultat
+
+- Un calcul rejouable d'une année sur l'autre, des fichiers RH jusqu'aux graphiques.
+- Écart de rémunération de 1,6 % en faveur des hommes, soit 38 points sur 40.
+- 3 femmes parmi les 10 plus hautes rémunérations, soit 5 points sur 10.
+- Taux de promotion proches : 18,03 % des femmes et 16,92 % des hommes.
+- Recommandations : suivre la répartition des augmentations et la place des femmes dans les plus hauts salaires.
+
+**Limites.** Faute de catégories professionnelles dans les données, tous les salariés sont traités comme un seul groupe.
+
+## Aperçu
+
+<img src="./img1.png" alt="Workflow KNIME : de l'import à l'export anonymisé" width="800" />
+
+*Workflow KNIME : de l'import à l'export anonymisé*
+
+## Outils
+
+KNIME, PowerPoint.
+
+## Livrables
+
+- [Workflow KNIME](Bardey_Remi_1_workflow_KNIME_082025.knwf)
+- [Présentation (PDF)](Bardey_Remi_3_Pr%C3%A9sentation_082025.pdf)
+
+---
+
+[← Projet 6](../06-tableau-bord-dynamique-power-bi/README.md) · [Accueil](../../README.md) · [Projet 8 →](../08%20-%20Analyse%20des%20ventes%20d%27une%20librairie/README.md)
